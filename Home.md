@@ -27,4 +27,6 @@ pääkäyttäjä salasana | Q2werty
 ensimmäinen käyttäjä | mias
 ensimmäisen käyttäjän salana | Q2werty
 
+Koneen palveluihin lisättiin **SSH**-palvelin. Muutoin asennus tehtiin oletusasetuksin.
+
 
