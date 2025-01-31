@@ -6,11 +6,25 @@ Yritys myy ja marrkinoi sähköisiä paikkatietopalveluita. Niitä tuotetaan use
 Palvelin luodaan **HyperV**-virtuaalikoneelle, jonka käyttöjärjestelmä on **Debian 12 ** 
 
 Virtuaalikoneen asetusten yhteenveto;
-'''
+```
 Name: Debian12
 Generation: Generation 2
 Memory: 4096 MB
 Network: NatSwitch
 Hard Disk: D:\Hyper-V\Debian12\Debian12\Virtual Hard Disks\Debian12.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed from M:\lnx\Debian\debian-12.9.0-amd64-netinst.iso
-'''
+```
+Koneelle määriteltiin kiinteä IP-osoite `192.168.222.70/24`. Muut asetukset ilmenevät seuraavasta taulukosta
+
+| Asetus | Arvo|
+|---|---|
+Reititin  | 192.168.222.1
+DNS-Palvelin 1 | 10.66.0.2
+DNS-Palvelin 2 | 10.66.0.3
+konenimi (Host) | webdeb
+verkko (network) | spatial.intra
+pääkäyttäjä salasana | Q2werty
+ensimmäinen käyttäjä | mias
+ensimmäisen käyttäjän salana | Q2werty
+
+
