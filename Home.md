@@ -39,4 +39,19 @@ adduser mias sudo
 
 Lisäyksen voi tehdä  Debian 12 versiossa useilla eri tavoilla ks. https://itslinuxguide.com/add-users-sudoers-file-debian/
 
+### NGINX-palvelun asennus
+
+Web-palvelu asennetaan seuraavia komentoja käyttämällä
+```shell
+apt update
+apt install nginx 
+systemctl enable nginx
+```
+Viimeinen komentoa tekee web-palvelimesta automaattisesti käynnistyvän. `systemctl`-komennoilla käynnistetään ja sammutetaan palveluita:
+
+* `systemctl status nginx` näyttää palvelimen tilan ja sen käyttämät resurssit
+* `systemctl stop nginx` pysäyttää palvelimen
+* `systemctl start nginx` käynnistää palvelimen
+* `systemclt restart nginx` käynnistää palvelimen uudelleen. Käytetään päivitysten yhteydessä. 
+
 
