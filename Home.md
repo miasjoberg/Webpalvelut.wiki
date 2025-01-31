@@ -52,6 +52,19 @@ Viimeinen komentoa tekee web-palvelimesta automaattisesti käynnistyvän. `syste
 * `systemctl status nginx` näyttää palvelimen tilan ja sen käyttämät resurssit
 * `systemctl stop nginx` pysäyttää palvelimen
 * `systemctl start nginx` käynnistää palvelimen
-* `systemclt restart nginx` käynnistää palvelimen uudelleen. Käytetään päivitysten yhteydessä. 
+* `systemctl restart nginx` käynnistää palvelimen uudelleen. Käytetään päivitysten yhteydessä. 
+
+### Webmin-hallinta
+Sivujen päivittämistä ja tiedostojen siirtoa helpottamaan asennettiin  **Webmin**-sovellus:
+
+```shell
+apt install curl
+curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
+apt-get install --install-recommends webmin usermin
+systemctl enable webin
+```
+
+Webmin-palvelimeen päästään todellisen koneen selaimella osoitteella `http://192.168.222.70:10000`.
+
 
 
