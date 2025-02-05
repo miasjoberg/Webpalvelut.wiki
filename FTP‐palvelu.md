@@ -14,3 +14,8 @@ Seuraavaksi muokataan asetustiedosto komennolla `nano /etc/ssh/sshd_config`. Tie
 
 ![image](https://github.com/user-attachments/assets/53c73568-1207-4707-b6e7-740c4bf8c5a8)
 
+WinSCP:ssä on bugi, joka saattaa estää tilin käyttämisen. Silloin muutetaan käyttäjän asetuksia seuraavasti:
+
+![image](https://github.com/user-attachments/assets/81ae4b1d-fe71-4486-882b-8802e1c71d75)
+
+
