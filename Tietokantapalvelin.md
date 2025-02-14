@@ -9,4 +9,6 @@ Tämän jälkeen annetaan pääkäyttötunnukselle `postgres` salasanaksi esim. 
 
 ![image](https://github.com/user-attachments/assets/43eb4c27-ab9e-4708-9d97-9ed8936502f5)
 
-Kaikkikäyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin ja salasanat salakirjoitetaan MD5-algoritmillä ( Message Digest version 5). Tämä luo rivin `host all all 192.6168.222.0/24 md5`tiedostoon `pg_hba.conf`. PostgreSQL v. 15 ei kuitenkaan kuuntele oletuksena muita verkkokortteja kuin `127.0.0.1`-korttia. Jos halutaan, että kone kuuntelee kaikkia verkkokortteja lisätään rivi `listen_addresses = '*'` tiedostoon `postgresql.conf`. Debian-asennuksessa tiedosto löytyy `/etc/postgresql/15/main`-hakemistosta 
+Kaikkikäyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin ja salasanat salakirjoitetaan MD5-algoritmillä ( Message Digest version 5). Tämä luo rivin `host all all 192.6168.222.0/24 md5`tiedostoon `pg_hba.conf`. PostgreSQL v. 15 ei kuitenkaan kuuntele oletuksena muita verkkokortteja kuin `127.0.0.1`-korttia. Jos halutaan, että kone kuuntelee kaikkia verkkokortteja lisätään rivi `listen_addresses = '*'` tiedostoon `postgresql.conf`. Debian-asennuksessa tiedosto löytyy `/etc/postgresql/15/main`-hakemistosta.
+
+Kun `.conf`-tiedostoja on muokattu, palvelin on käynnistettävä uudestaan  Webminin stop ja start painikkeiden avulla tai annettava komentoriviltä komento `systemctl restart postgresql`.
