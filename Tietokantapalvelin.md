@@ -12,3 +12,7 @@ Tämän jälkeen annetaan pääkäyttötunnukselle `postgres` salasanaksi esim. 
 Kaikki käyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin ja salasanat salakirjoitetaan MD5-algoritmillä ( Message Digest version 5). Tämä luo rivin `host all all 192.168.222.0/24 md5`tiedostoon `pg_hba.conf`. PostgreSQL v. 15 ei kuitenkaan kuuntele oletuksena muita verkkokortteja kuin `127.0.0.1`-korttia. Jos halutaan, että kone kuuntelee kaikkia verkkokortteja lisätään rivi `listen_addresses = '*'` tiedostoon `postgresql.conf`. Debian-asennuksessa tiedosto löytyy `/etc/postgresql/15/main`-hakemistosta.
 
 Kun `.conf`-tiedostoja on muokattu, palvelin on käynnistettävä uudestaan  Webminin stop ja start painikkeiden avulla tai annettava komentoriviltä komento `systemctl restart postgresql`.
+
+# Hallintatyökalujen asentaminen
+Windows-työasemaan asennetetaan **PG Admin 4** -ohjelma osoitteesta [Pg Admin org:sivuilta](https://www.https://www.pgadmin.org/download/pgadmin-4-windows/). Jos koneessa on ennestään hallintaohjelma se kannattaa poistaa kokonaisuudessaan enne uuden version asentamista. Tietokantojen suunnittelua varten asennetaan **SQL Power Architect** - sovellus [Best of Bi:n sivuilta](https://bestofbi.com/products/sql-power-architect-data-modeling/). Koska itse palvelin on asennettu *Debian-alustalle tarvitaan Windows-ajurit. **Java Database Connector (JDBC)** ajurit mahdollistavat SQL Power Architet- sovelluksen 
+ja DBeaver-monitietokantasovelluksen käyttämisen. Ajurit ladataan [Postresql.org:n sivuilta](jdbc.postgresql.org download)
