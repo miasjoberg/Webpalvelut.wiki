@@ -35,7 +35,7 @@ Yhteyden luomisen jälkeen on aina syytä testata yhteyden toiminta `Test Connec
 |---|---|
 Java Database Connector (JDBC) | https://jdbc.postgresql.org/download/
 .net (npqsql) | https://github.com/npgsql/npgsql/releases
-Open Database COnnector (ODBC) https://www.postgresql.org/ftp/odbc/releases/
+Open Database Connector (ODBC) | https://www.postgresql.org/ftp/odbc/releases/
 
 
 ## DBeaver
