@@ -51,7 +51,7 @@ Tietokantoighin liittyviä käyttöoikeuksia voidaan määritellä sekä komento
 ![image](https://github.com/user-attachments/assets/7cf09d40-db82-4472-bde8-62d424b28dcd)
 
 
-Sekä käyttäjällä ett' ryhmälle voidaan määritellä' käyttöoikeuksia ei tietokantaobjekteihin. Oikeudet ilmenevät seuravasta taulukosta:
+Sekä käyttäjällä että ryhmälle voidaan määritellä käyttöoikeuksia eri tietokantaobjekteihin. Oikeudet ilmenevät seuravasta taulukosta:
 
 | Nimitys | Oikeus
 |---|---|
@@ -59,11 +59,11 @@ Sekä käyttäjällä ett' ryhmälle voidaan määritellä' käyttöoikeuksia ei
 `INSERT` | Lisätä tietoja
 `UPDATE` | Muokata tietoja
 `DELETE` | Poistaa tietoja
-`TRUNCATE`|
-`CREATE` |
-`GRANT`|
-`REFEGRANCES`|
-`TRIGGER` |
+`TRUNCATE`| Poistaa kaikki tiedot
+`CREATE` | Luoda tietokantaobjekteja
+`GRANT`| Myöntää oikeuksia
+`REFEGRANCES`| Määritellä relaatitioviittauksia
+`TRIGGER` | Käyttää liipaisimia
  
 
 
