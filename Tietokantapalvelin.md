@@ -46,16 +46,16 @@ Yhteys tietokantaan luodaan painikevalikon "töpseli"-painikkeen avulla. Tietoka
 Valitsemalla `Show all databases` -ruudun yhteys näyttää palvelimen kaikki tietokannat. Yhteyden varmistetaan `Test Connection` - painikkeella.
 
 ## Käyttöoikeudet
-Tietokantoighin liittyviä käyttöoikeuksia voidaan määritellä sekä komentopohjaisesti  eetä PG Admin ja DBeaver -sovelluksien graafisista käyttöliittymistä. PostgreSQL: käyttäjähallinta on erittäin pelkistetty. KÄyttäjästä ja käyttäjäryhmästä käytetetään termia **rooli** ( role). Jos roolin avulla voi kirjautua, kyseessä on käyttäjätunnus  ( user, login). Jos roolilla ei ole kirjautumisominaisuutta se on ryhmä.
+Tietokantoighin liittyviä käyttöoikeuksia voidaan määritellä sekä komentopohjaisesti  eetä PG Admin ja DBeaver -sovelluksien graafisista käyttöliittymistä. PostgreSQL: käyttäjähallinta on erittäin pelkistetty. KÄyttäjästä ja käyttäjäryhmästä käytetetään termia **rooli** ( role). Jos roolin avulla voi kirjautua, kyseessä on käyttäjätunnus  ( user, login). Jos roolilla ei ole kirjautumisominaisuutta se on ryhmä
 
-![image](https://github.com/user-attachments/assets/7cf09d40-db82-4472-bde8-62d424b28dcd)
-
+![image](https://github.com/user-attachments/assets/c9e11620-4279-4110-bb13-dddae94ee85f)
 
 Sekä käyttäjällä että ryhmälle voidaan määritellä käyttöoikeuksia eri tietokantaobjekteihin. Oikeudet ilmenevät seuravasta taulukosta:
 
 | Nimitys | Oikeus
 |---|---|
 `SELECT` | Lukea tiedot
+`USAGE`| Proseduurien ja funktioiden suoritus
 `INSERT` | Lisätä tietoja
 `UPDATE` | Muokata tietoja
 `DELETE` | Poistaa tietoja
