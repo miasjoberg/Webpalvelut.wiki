@@ -29,13 +29,20 @@ Sovellukseen on alussa lisättävä JDBC-ajurit. Ajurit lisätään `.jar`-tiedo
 
 ![image](https://github.com/user-attachments/assets/633aa2d5-7a3f-4416-876a-4d5343870d91)
  
-Yhteyden luomisen jälkeen on aina syytä testata yhteyden toiminta `Test Connection - painikkeella`. JDBC ajurit löytyvät [Postresql.org:n sivuilta](https://jdbc.postgresql.org/download/)
+Yhteyden luomisen jälkeen on aina syytä testata yhteyden toiminta `Test Connection - painikkeella`. JDBC ajurit löytyvät [Postresql.org:n sivuilta](https://jdbc.postgresql.org/download/). Jos tietokantapalvelin asennetaan **Windows-alustalle** ajurit asennetaan palvelimen asennusohjelman ** Stack Builder** avulla. Jos asennusohjelmaa ei käytetä ajurit on asennetteva käsin. Ajurien latauslinkit ilmenevät seuraavasta taulukosta:
+
+| Ajuri | Latausosoite |
+|---|---|
+Java Database Connector (JDBC) | https://jdbc.postgresql.org/download/
+.net (npqsql) | https://github.com/npgsql/npgsql/releases
+Open Database COnnector (ODBC) https://www.postgresql.org/ftp/odbc/releases/
+
 
 ## DBeaver
 Yhteys tietokantaan luodaan painikevalikon "töpseli"-painikkeen avulla. Tietokannan tyypiksi valitaan PostgreSQL ja annetaan tietokannan yhteystiedot:
 
 ![image](https://github.com/user-attachments/assets/15e330a0-239c-4b70-b662-d91b8675459e)
 
-Valitsemalla `Show all databases` -ruudun yhteys näyttää palvelimen kaikki tietokannat. Yhteyden varmistetaan `test Connection` - painikkeella
+Valitsemalla `Show all databases` -ruudun yhteys näyttää palvelimen kaikki tietokannat. Yhteyden varmistetaan `Test Connection` - painikkeella
 
 
