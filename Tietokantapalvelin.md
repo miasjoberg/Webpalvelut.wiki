@@ -25,11 +25,11 @@ PG Admin on ilmainen hallintatyökalu PostreSQL-tietokantapalvelienten ylläpito
 Hallintaohjelma piilottaa hakemistopuun oletuksena. Sitä tarvitaan kuitenkin kyselyissä tietokantaobjektien tuomisessa kyselyikkunaan. Sen saa näkyviin muuttamassa asetuksia: `File - Preferences - Miscellaneous - User Interface - Layout - Classic`.
 
 ## SQL Power Architect
-Sovellukseen on alussa lisättävä JDBC-ajurit. Ajurit lisätään `.jar`-tiedostoina. Lisäystä tapahtuu valikkoriviltä `Connections - COnnection Managaer - JDBC Drivers`. Ajureiden lisäyksen jälkeen luodaan yhteys tietokantapalvelimeen COnnection Manager työkalkulla:
+Sovellukseen on alussa lisättävä JDBC-ajurit. Ajurit lisätään `.jar`-tiedostoina. Lisäystä tapahtuu valikkoriviltä `Connections - COnnection Managaer - JDBC Drivers`. Ajureiden lisäyksen jälkeen luodaan yhteys tietokantapalvelimeen Connection Manager työkalulla:
 
 ![image](https://github.com/user-attachments/assets/633aa2d5-7a3f-4416-876a-4d5343870d91)
  
-Yhteyden luomisen jälkeen on aina syytä testata yhteyden toiminta `Test Connection - painikkeella`
+Yhteyden luomisen jälkeen on aina syytä testata yhteyden toiminta `Test Connection - painikkeella`. JDBC ajurit löytyvät [Postresql.org:n sivuilta](https://jdbc.postgresql.org/download/)
 
 ## DBeaver
 Yhteys tietokantaan luodaan painikevalikon "töpseli"-painikkeen avulla. Tietokannan tyypiksi valitaan PostgreSQL ja annetaan tietokannan yhteystiedot:
